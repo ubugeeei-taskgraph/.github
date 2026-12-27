@@ -1,6 +1,6 @@
 # Taskgraph Summary
 
-Generated at 2026-12-27 21:21 JST.
+Generated at 2026-12-28 04:18 JST.
 
 This file is generated automatically every 3 hours from the taskgraph repositories.
 
@@ -12,7 +12,7 @@ This file is generated automatically every 3 hours from the taskgraph repositori
 
 ## Current focus
 
-### Weekly focus (2026-W52)
+### Weekly focus (2026-W53)
 
 Public focus tasks:
 - None
